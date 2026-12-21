@@ -3660,7 +3660,7 @@
 		(uuid "03fad976-7585-464b-95dd-6d7701a98c62")
 	)
 	(junction
-		(at 193.04 137.16)
+		(at 208.28 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "12c8507e-6e92-431f-89c0-be0ea9e59af8")
@@ -3678,13 +3678,19 @@
 		(uuid "2266a128-3324-4866-8617-f60469bc6285")
 	)
 	(junction
-		(at 78.74 137.16)
+		(at 201.93 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "274d5785-d367-48e4-a646-e8b018433078")
+	)
+	(junction
+		(at 93.98 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2eb59975-4bcc-4331-91d9-0b28feb36221")
 	)
 	(junction
-		(at 101.6 137.16)
+		(at 116.84 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "41cf6d2d-d670-4df8-9da5-08d8608e0c4a")
@@ -3702,25 +3708,31 @@
 		(uuid "841bf940-f211-430d-8a28-c0171f35c6d6")
 	)
 	(junction
-		(at 124.46 137.16)
+		(at 139.7 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "84e8c16d-f2c3-48ab-8ba1-674f0103d041")
 	)
 	(junction
-		(at 55.88 137.16)
+		(at 71.12 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9a257020-c1b0-41b0-97bc-cd7e2b0388f6")
 	)
 	(junction
-		(at 170.18 137.16)
+		(at 180.34 22.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a56e640c-a7d9-42d6-860b-07eca7de50b8")
+	)
+	(junction
+		(at 185.42 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b6f917d5-7989-49a6-9ee5-e1b9ad5d82e9")
 	)
 	(junction
-		(at 147.32 137.16)
+		(at 162.56 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b9e9465c-f041-4e9c-b1b4-165c9c55a998")
@@ -3732,7 +3744,7 @@
 		(uuid "c13c3618-93ed-4562-be0d-c1b9a027b496")
 	)
 	(junction
-		(at 33.02 137.16)
+		(at 48.26 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d42c0b4a-d824-44fd-ae14-6d18e5ac7e75")
@@ -3754,7 +3766,7 @@
 		(uuid "0b179345-6fe2-4d25-98a5-d6d1b537ff05")
 	)
 	(no_connect
-		(at 200.66 148.59)
+		(at 215.9 148.59)
 		(uuid "1f23faf7-fed2-43a3-bb93-0fd2c29a8d4a")
 	)
 	(no_connect
@@ -3823,7 +3835,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 148.59) (xy 185.42 148.59)
+			(xy 193.04 148.59) (xy 200.66 148.59)
 		)
 		(stroke
 			(width 0)
@@ -3843,7 +3855,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 137.16) (xy 55.88 140.97)
+			(xy 71.12 137.16) (xy 71.12 140.97)
 		)
 		(stroke
 			(width 0)
@@ -3883,7 +3895,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 133.35) (xy 170.18 137.16)
+			(xy 185.42 133.35) (xy 185.42 137.16)
 		)
 		(stroke
 			(width 0)
@@ -3903,7 +3915,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 148.59) (xy 71.12 148.59)
+			(xy 78.74 148.59) (xy 86.36 148.59)
 		)
 		(stroke
 			(width 0)
@@ -3913,7 +3925,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 133.35) (xy 193.04 137.16)
+			(xy 208.28 133.35) (xy 208.28 137.16)
 		)
 		(stroke
 			(width 0)
@@ -3953,7 +3965,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 133.35) (xy 147.32 137.16)
+			(xy 162.56 133.35) (xy 162.56 137.16)
 		)
 		(stroke
 			(width 0)
@@ -4013,6 +4025,16 @@
 	)
 	(wire
 		(pts
+			(xy 180.34 22.86) (xy 198.12 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60597cea-1a1d-44c2-bfb4-55245a954ac5")
+	)
+	(wire
+		(pts
 			(xy 115.57 96.52) (xy 115.57 101.6)
 		)
 		(stroke
@@ -4033,7 +4055,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 137.16) (xy 78.74 140.97)
+			(xy 93.98 137.16) (xy 93.98 140.97)
 		)
 		(stroke
 			(width 0)
@@ -4043,7 +4065,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 133.35) (xy 33.02 137.16)
+			(xy 48.26 133.35) (xy 48.26 137.16)
 		)
 		(stroke
 			(width 0)
@@ -4073,7 +4095,17 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 148.59) (xy 93.98 148.59)
+			(xy 210.82 30.48) (xy 201.93 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bee7e01-3276-4ccb-a9f4-b73d14e5d4e0")
+	)
+	(wire
+		(pts
+			(xy 101.6 148.59) (xy 109.22 148.59)
 		)
 		(stroke
 			(width 0)
@@ -4083,7 +4115,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 137.16) (xy 33.02 140.97)
+			(xy 48.26 137.16) (xy 48.26 140.97)
 		)
 		(stroke
 			(width 0)
@@ -4093,7 +4125,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 137.16) (xy 101.6 140.97)
+			(xy 116.84 137.16) (xy 116.84 140.97)
 		)
 		(stroke
 			(width 0)
@@ -4103,7 +4135,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 137.16) (xy 193.04 140.97)
+			(xy 208.28 137.16) (xy 208.28 140.97)
 		)
 		(stroke
 			(width 0)
@@ -4133,7 +4165,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 137.16) (xy 170.18 140.97)
+			(xy 185.42 137.16) (xy 185.42 140.97)
 		)
 		(stroke
 			(width 0)
@@ -4143,7 +4175,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 133.35) (xy 55.88 137.16)
+			(xy 71.12 133.35) (xy 71.12 137.16)
 		)
 		(stroke
 			(width 0)
@@ -4153,7 +4185,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 137.16) (xy 124.46 140.97)
+			(xy 139.7 137.16) (xy 139.7 140.97)
 		)
 		(stroke
 			(width 0)
@@ -4163,7 +4195,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 133.35) (xy 101.6 137.16)
+			(xy 116.84 133.35) (xy 116.84 137.16)
 		)
 		(stroke
 			(width 0)
@@ -4183,13 +4215,23 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 148.59) (xy 139.7 148.59)
+			(xy 147.32 148.59) (xy 154.94 148.59)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "9cb55f13-d600-4618-98da-a54bcd4d5e7c")
+	)
+	(wire
+		(pts
+			(xy 179.07 22.86) (xy 180.34 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1e27cb9-80e0-4a0c-93ba-e79e8bdb1436")
 	)
 	(wire
 		(pts
@@ -4233,7 +4275,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 148.59) (xy 116.84 148.59)
+			(xy 124.46 148.59) (xy 132.08 148.59)
 		)
 		(stroke
 			(width 0)
@@ -4243,7 +4285,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 133.35) (xy 78.74 137.16)
+			(xy 93.98 133.35) (xy 93.98 137.16)
 		)
 		(stroke
 			(width 0)
@@ -4263,7 +4305,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 137.16) (xy 147.32 140.97)
+			(xy 162.56 137.16) (xy 162.56 140.97)
 		)
 		(stroke
 			(width 0)
@@ -4273,13 +4315,33 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 148.59) (xy 48.26 148.59)
+			(xy 201.93 30.48) (xy 198.12 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4b69f89-b91b-4c7c-a9da-84ec4646443d")
+	)
+	(wire
+		(pts
+			(xy 55.88 148.59) (xy 63.5 148.59)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "c66a164b-3a6f-4283-a75f-0978240157d8")
+	)
+	(wire
+		(pts
+			(xy 198.12 30.48) (xy 198.12 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c68e682f-38b4-44cb-bbd5-1d2821e124bc")
 	)
 	(wire
 		(pts
@@ -4333,7 +4395,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 148.59) (xy 162.56 148.59)
+			(xy 170.18 148.59) (xy 177.8 148.59)
 		)
 		(stroke
 			(width 0)
@@ -4363,7 +4425,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 133.35) (xy 124.46 137.16)
+			(xy 139.7 133.35) (xy 139.7 137.16)
 		)
 		(stroke
 			(width 0)
@@ -4739,7 +4801,7 @@
 	)
 	(global_label "LED_DIN"
 		(shape input)
-		(at 25.4 148.59 180)
+		(at 35.56 148.59 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4749,7 +4811,7 @@
 		)
 		(uuid "d53c9e19-23ec-4c6b-af38-ccd90d666211")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 14.7948 148.59 0)
+			(at 24.9548 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4883,7 +4945,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 55.88 156.21 0)
+		(at 71.12 156.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4894,7 +4956,7 @@
 		(fields_autoplaced yes)
 		(uuid "002226fd-2d09-4b35-a7f7-29487c66f349")
 		(property "Reference" "#PWR027"
-			(at 55.88 162.56 0)
+			(at 71.12 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4905,7 +4967,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 55.88 161.29 0)
+			(at 71.12 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4915,7 +4977,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 55.88 156.21 0)
+			(at 71.12 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4926,7 +4988,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 55.88 156.21 0)
+			(at 71.12 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4937,7 +4999,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 55.88 156.21 0)
+			(at 71.12 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4961,7 +5023,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 104.14 137.16 90)
+		(at 119.38 137.16 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4971,7 +5033,7 @@
 		(dnp no)
 		(uuid "0160f58e-cdfa-434a-8fff-d1efa815e7b8")
 		(property "Reference" "C8"
-			(at 104.14 130.81 90)
+			(at 119.38 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4981,7 +5043,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 105.918 133.35 90)
+			(at 121.158 133.35 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4990,8 +5052,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 104.14 137.16 0)
+		(property "Footprint" "EasyEDA:R0603"
+			(at 119.38 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5002,7 +5064,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 104.14 137.16 0)
+			(at 119.38 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5013,7 +5075,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 114.3 137.16 0)
+			(at 129.54 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5040,7 +5102,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 147.32 133.35 0)
+		(at 162.56 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5051,7 +5113,7 @@
 		(fields_autoplaced yes)
 		(uuid "0f19f818-8da0-4b9d-819c-2951b8875467")
 		(property "Reference" "#PWR038"
-			(at 147.32 137.16 0)
+			(at 162.56 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5062,7 +5124,7 @@
 			)
 		)
 		(property "Value" "VBUS"
-			(at 147.32 128.27 0)
+			(at 162.56 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5072,7 +5134,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 147.32 133.35 0)
+			(at 162.56 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5083,7 +5145,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 147.32 133.35 0)
+			(at 162.56 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5094,7 +5156,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 147.32 133.35 0)
+			(at 162.56 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5363,7 +5425,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 124.46 156.21 0)
+		(at 139.7 156.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5374,7 +5436,7 @@
 		(fields_autoplaced yes)
 		(uuid "122b3ea2-0501-47eb-bec3-fa8c130f626d")
 		(property "Reference" "#PWR036"
-			(at 124.46 162.56 0)
+			(at 139.7 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5385,7 +5447,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 124.46 161.29 0)
+			(at 139.7 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5395,7 +5457,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 124.46 156.21 0)
+			(at 139.7 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5406,7 +5468,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 124.46 156.21 0)
+			(at 139.7 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5417,7 +5479,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 124.46 156.21 0)
+			(at 139.7 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5638,6 +5700,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 173.99 22.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "14036f49-ad24-48e1-b77f-ca534885ee03")
+		(property "Reference" "SW6"
+			(at 173.99 15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RESET"
+			(at 173.99 17.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-1608-10_AVX-L_HandSolder"
+			(at 173.99 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 173.99 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 173.99 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eeee508c-e0ad-4762-b0f8-34ddcc7a2977")
+		)
+		(pin "2"
+			(uuid "0be6f751-9538-4f78-8e5d-1365f6ff581d")
+		)
+		(instances
+			(project "DeskMate"
+				(path "/2888927c-9dcb-4144-b06b-45a6229658f9"
+					(reference "SW6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 226.06 81.28 0)
 		(unit 1)
@@ -5795,7 +5937,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 149.86 137.16 90)
+		(at 165.1 137.16 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5805,7 +5947,7 @@
 		(dnp no)
 		(uuid "24c10769-c236-4db9-b91f-d5062f3b67cc")
 		(property "Reference" "C10"
-			(at 149.86 130.81 90)
+			(at 165.1 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5815,7 +5957,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 151.638 133.35 90)
+			(at 166.878 133.35 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5824,8 +5966,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 149.86 137.16 0)
+		(property "Footprint" "EasyEDA:R0603"
+			(at 165.1 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5836,7 +5978,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.86 137.16 0)
+			(at 165.1 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5847,7 +5989,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 160.02 137.16 0)
+			(at 175.26 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6072,8 +6214,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
-		(at 81.28 137.16 90)
+		(lib_id "power:GND")
+		(at 168.91 22.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6081,9 +6223,11 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "346fc3ea-ac2f-48f1-a359-0c13754dc98a")
-		(property "Reference" "C7"
-			(at 81.28 130.81 90)
+		(fields_autoplaced yes)
+		(uuid "2eb85a98-c8b8-446f-b714-98f41c860205")
+		(property "Reference" "#PWR048"
+			(at 168.91 29.21 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6092,8 +6236,8 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
-			(at 83.058 133.35 90)
+		(property "Value" "GND"
+			(at 168.91 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6103,7 +6247,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 81.28 137.16 0)
+			(at 168.91 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6114,7 +6258,83 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 137.16 0)
+			(at 168.91 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 168.91 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cee96ba3-6e12-4eb3-9187-7743580fb4be")
+		)
+		(instances
+			(project "DeskMate"
+				(path "/2888927c-9dcb-4144-b06b-45a6229658f9"
+					(reference "#PWR048")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 96.52 137.16 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "346fc3ea-ac2f-48f1-a359-0c13754dc98a")
+		(property "Reference" "C7"
+			(at 96.52 130.81 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 98.298 133.35 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "EasyEDA:R0603"
+			(at 96.52 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6125,7 +6345,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 91.44 137.16 0)
+			(at 106.68 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6312,7 +6532,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 101.6 156.21 0)
+		(at 116.84 156.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6323,7 +6543,7 @@
 		(fields_autoplaced yes)
 		(uuid "40bcbc2d-4c4f-4c6a-8c7c-a4cf6a1093fb")
 		(property "Reference" "#PWR033"
-			(at 101.6 162.56 0)
+			(at 116.84 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6334,7 +6554,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 101.6 161.29 0)
+			(at 116.84 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6344,7 +6564,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 101.6 156.21 0)
+			(at 116.84 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6355,7 +6575,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 156.21 0)
+			(at 116.84 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6366,7 +6586,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 101.6 156.21 0)
+			(at 116.84 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6467,7 +6687,7 @@
 	)
 	(symbol
 		(lib_id "LED:SK6812")
-		(at 33.02 148.59 0)
+		(at 48.26 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6478,7 +6698,7 @@
 		(fields_autoplaced yes)
 		(uuid "47d03084-9136-43ff-8ef5-63f913285c95")
 		(property "Reference" "D2"
-			(at 43.18 142.1698 0)
+			(at 58.42 142.1698 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6488,7 +6708,7 @@
 			)
 		)
 		(property "Value" "SK6812"
-			(at 43.18 144.7098 0)
+			(at 58.42 144.7098 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6498,7 +6718,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_SK6812_PLCC4_5.0x5.0mm_P3.2mm"
-			(at 34.29 156.21 0)
+			(at 49.53 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6510,7 +6730,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/1138/SK6812+LED+datasheet+.pdf"
-			(at 35.56 158.115 0)
+			(at 50.8 158.115 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6522,7 +6742,7 @@
 			)
 		)
 		(property "Description" "RGB LED with integrated controller"
-			(at 33.02 148.59 0)
+			(at 48.26 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6637,7 +6857,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 60.96 137.16 0)
+		(at 76.2 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6647,7 +6867,7 @@
 		(dnp no)
 		(uuid "4a34df2d-24ac-46f2-bbb2-42befa4130b9")
 		(property "Reference" "#PWR028"
-			(at 60.96 143.51 0)
+			(at 76.2 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6658,7 +6878,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 60.96 141.224 0)
+			(at 76.2 141.224 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6668,7 +6888,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 60.96 137.16 0)
+			(at 76.2 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6679,7 +6899,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 60.96 137.16 0)
+			(at 76.2 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6690,7 +6910,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 60.96 137.16 0)
+			(at 76.2 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6954,7 +7174,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 172.72 137.16 90)
+		(at 187.96 137.16 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6964,7 +7184,7 @@
 		(dnp no)
 		(uuid "4f4f4a27-564a-4913-8979-36b3f5117565")
 		(property "Reference" "C11"
-			(at 172.72 130.81 90)
+			(at 187.96 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6974,7 +7194,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 174.498 133.35 90)
+			(at 189.738 133.35 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6983,8 +7203,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 172.72 137.16 0)
+		(property "Footprint" "EasyEDA:R0603"
+			(at 187.96 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6995,7 +7215,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 172.72 137.16 0)
+			(at 187.96 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7006,7 +7226,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 182.88 137.16 0)
+			(at 198.12 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7188,7 +7408,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 175.26 137.16 0)
+		(at 190.5 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7198,7 +7418,7 @@
 		(dnp no)
 		(uuid "57d44860-5f50-4341-9763-c35b70407a9a")
 		(property "Reference" "#PWR043"
-			(at 175.26 143.51 0)
+			(at 190.5 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7209,7 +7429,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 175.26 141.224 0)
+			(at 190.5 141.224 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7219,7 +7439,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 175.26 137.16 0)
+			(at 190.5 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7230,7 +7450,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 175.26 137.16 0)
+			(at 190.5 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7241,7 +7461,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 175.26 137.16 0)
+			(at 190.5 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7343,7 +7563,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 129.54 137.16 0)
+		(at 144.78 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7353,7 +7573,7 @@
 		(dnp no)
 		(uuid "5bff38ee-9d89-4b28-a7be-a73a4783a82f")
 		(property "Reference" "#PWR037"
-			(at 129.54 143.51 0)
+			(at 144.78 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7364,7 +7584,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 129.54 141.224 0)
+			(at 144.78 141.224 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7374,7 +7594,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 129.54 137.16 0)
+			(at 144.78 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7385,7 +7605,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 137.16 0)
+			(at 144.78 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7396,7 +7616,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 129.54 137.16 0)
+			(at 144.78 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7420,7 +7640,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 195.58 137.16 90)
+		(at 210.82 137.16 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7430,7 +7650,7 @@
 		(dnp no)
 		(uuid "5f978c1a-add8-4c60-a73f-718a5d5bb494")
 		(property "Reference" "C12"
-			(at 195.58 130.81 90)
+			(at 210.82 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7440,7 +7660,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 197.358 133.35 90)
+			(at 212.598 133.35 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7449,8 +7669,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 195.58 137.16 0)
+		(property "Footprint" "EasyEDA:R0603"
+			(at 210.82 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7461,7 +7681,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 195.58 137.16 0)
+			(at 210.82 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7472,7 +7692,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 205.74 137.16 0)
+			(at 220.98 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7499,7 +7719,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 101.6 133.35 0)
+		(at 116.84 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7510,7 +7730,7 @@
 		(fields_autoplaced yes)
 		(uuid "614a3c9f-6e86-4029-b35a-282312365e61")
 		(property "Reference" "#PWR032"
-			(at 101.6 137.16 0)
+			(at 116.84 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7521,7 +7741,7 @@
 			)
 		)
 		(property "Value" "VBUS"
-			(at 101.6 128.27 0)
+			(at 116.84 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7531,7 +7751,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 101.6 133.35 0)
+			(at 116.84 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7542,7 +7762,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 133.35 0)
+			(at 116.84 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7553,7 +7773,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 101.6 133.35 0)
+			(at 116.84 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7577,7 +7797,7 @@
 	)
 	(symbol
 		(lib_id "LED:SK6812")
-		(at 170.18 148.59 0)
+		(at 185.42 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7588,7 +7808,7 @@
 		(fields_autoplaced yes)
 		(uuid "6216101a-a19b-446b-89b5-252c52f138d8")
 		(property "Reference" "D8"
-			(at 180.34 142.1698 0)
+			(at 195.58 142.1698 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7598,7 +7818,7 @@
 			)
 		)
 		(property "Value" "SK6812"
-			(at 180.34 144.7098 0)
+			(at 195.58 144.7098 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7608,7 +7828,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_SK6812_PLCC4_5.0x5.0mm_P3.2mm"
-			(at 171.45 156.21 0)
+			(at 186.69 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7620,7 +7840,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/1138/SK6812+LED+datasheet+.pdf"
-			(at 172.72 158.115 0)
+			(at 187.96 158.115 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7632,7 +7852,7 @@
 			)
 		)
 		(property "Description" "RGB LED with integrated controller"
-			(at 170.18 148.59 0)
+			(at 185.42 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7665,7 +7885,7 @@
 	)
 	(symbol
 		(lib_id "LED:SK6812")
-		(at 124.46 148.59 0)
+		(at 139.7 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7676,7 +7896,7 @@
 		(fields_autoplaced yes)
 		(uuid "66351739-dc6f-4126-af69-76790abe9f59")
 		(property "Reference" "D6"
-			(at 134.62 142.1698 0)
+			(at 149.86 142.1698 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7686,7 +7906,7 @@
 			)
 		)
 		(property "Value" "SK6812"
-			(at 134.62 144.7098 0)
+			(at 149.86 144.7098 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7696,7 +7916,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_SK6812_PLCC4_5.0x5.0mm_P3.2mm"
-			(at 125.73 156.21 0)
+			(at 140.97 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7708,7 +7928,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/1138/SK6812+LED+datasheet+.pdf"
-			(at 127 158.115 0)
+			(at 142.24 158.115 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7720,7 +7940,7 @@
 			)
 		)
 		(property "Description" "RGB LED with integrated controller"
-			(at 124.46 148.59 0)
+			(at 139.7 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7753,7 +7973,7 @@
 	)
 	(symbol
 		(lib_id "LED:SK6812")
-		(at 193.04 148.59 0)
+		(at 208.28 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7764,7 +7984,7 @@
 		(fields_autoplaced yes)
 		(uuid "68a4247c-a47e-413e-ad9c-01379c35b3f7")
 		(property "Reference" "D9"
-			(at 203.2 142.1698 0)
+			(at 218.44 142.1698 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7774,7 +7994,7 @@
 			)
 		)
 		(property "Value" "SK6812"
-			(at 203.2 144.7098 0)
+			(at 218.44 144.7098 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7784,7 +8004,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_SK6812_PLCC4_5.0x5.0mm_P3.2mm"
-			(at 194.31 156.21 0)
+			(at 209.55 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7796,7 +8016,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/1138/SK6812+LED+datasheet+.pdf"
-			(at 195.58 158.115 0)
+			(at 210.82 158.115 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7808,7 +8028,7 @@
 			)
 		)
 		(property "Description" "RGB LED with integrated controller"
-			(at 193.04 148.59 0)
+			(at 208.28 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7923,7 +8143,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 83.82 137.16 0)
+		(at 99.06 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7933,7 +8153,7 @@
 		(dnp no)
 		(uuid "71063951-000e-4299-be38-0446a1737591")
 		(property "Reference" "#PWR031"
-			(at 83.82 143.51 0)
+			(at 99.06 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7944,7 +8164,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 83.82 141.224 0)
+			(at 99.06 141.224 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7954,7 +8174,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 83.82 137.16 0)
+			(at 99.06 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7965,7 +8185,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 137.16 0)
+			(at 99.06 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7976,7 +8196,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 83.82 137.16 0)
+			(at 99.06 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8071,6 +8291,84 @@
 			(project "DeskMate"
 				(path "/2888927c-9dcb-4144-b06b-45a6229658f9"
 					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 180.34 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "77425fea-68d0-4f6a-933a-b5d7742b6fe3")
+		(property "Reference" "#PWR049"
+			(at 180.34 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 180.34 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 180.34 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 180.34 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 180.34 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c2e621e1-038a-4d79-9d19-a053aa01124e")
+		)
+		(instances
+			(project "DeskMate"
+				(path "/2888927c-9dcb-4144-b06b-45a6229658f9"
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -8311,7 +8609,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 170.18 156.21 0)
+		(at 185.42 156.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8322,7 +8620,7 @@
 		(fields_autoplaced yes)
 		(uuid "7cb609b3-5e32-4ecd-838a-6998bac105df")
 		(property "Reference" "#PWR042"
-			(at 170.18 162.56 0)
+			(at 185.42 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8333,7 +8631,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 170.18 161.29 0)
+			(at 185.42 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8343,7 +8641,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 170.18 156.21 0)
+			(at 185.42 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8354,7 +8652,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 170.18 156.21 0)
+			(at 185.42 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8365,7 +8663,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 170.18 156.21 0)
+			(at 185.42 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8545,7 +8843,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 106.68 137.16 0)
+		(at 121.92 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8555,7 +8853,7 @@
 		(dnp no)
 		(uuid "8630b75a-109c-4726-9f54-4c55eb3429d0")
 		(property "Reference" "#PWR034"
-			(at 106.68 143.51 0)
+			(at 121.92 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8566,7 +8864,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 106.68 141.224 0)
+			(at 121.92 141.224 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8576,7 +8874,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 106.68 137.16 0)
+			(at 121.92 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8587,7 +8885,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 137.16 0)
+			(at 121.92 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8598,7 +8896,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 106.68 137.16 0)
+			(at 121.92 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8622,7 +8920,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 35.56 137.16 90)
+		(at 50.8 137.16 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8632,7 +8930,7 @@
 		(dnp no)
 		(uuid "86e95a30-0902-4af8-a067-0b922b8ce704")
 		(property "Reference" "C5"
-			(at 35.56 130.81 90)
+			(at 50.8 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8642,7 +8940,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 37.338 133.35 90)
+			(at 52.578 133.35 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8651,8 +8949,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 35.56 137.16 0)
+		(property "Footprint" "EasyEDA:R0603"
+			(at 50.8 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8663,7 +8961,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 35.56 137.16 0)
+			(at 50.8 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8674,7 +8972,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 45.72 137.16 0)
+			(at 60.96 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8694,6 +8992,88 @@
 			(project "DeskMate"
 				(path "/2888927c-9dcb-4144-b06b-45a6229658f9"
 					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 180.34 25.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8747d656-d361-4327-a765-82697c4ffe3d")
+		(property "Reference" "C13"
+			(at 182.88 24.1299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 182.88 26.6699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "EasyEDA:R0603"
+			(at 180.34 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 180.34 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 180.34 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0ed58e91-b958-4bf4-964c-7a7a580e1436")
+		)
+		(pin "1"
+			(uuid "c0725596-0ae0-4f66-bcc8-ec9b4b58f739")
+		)
+		(instances
+			(project "DeskMate"
+				(path "/2888927c-9dcb-4144-b06b-45a6229658f9"
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -8780,6 +9160,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small")
+		(at 38.1 148.59 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "919aaf45-e147-4b12-bf15-b9042e8b5a64")
+		(property "Reference" "R4"
+			(at 38.1 143.51 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "330R"
+			(at 38.1 146.05 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "EasyEDA:R0603"
+			(at 38.1 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 38.1 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b17eed08-48b9-475c-9beb-bc9062a9e9ba")
+		)
+		(pin "2"
+			(uuid "be3a88e1-48c7-4429-b9bb-f3de7b8b0014")
+		)
+		(instances
+			(project "DeskMate"
+				(path "/2888927c-9dcb-4144-b06b-45a6229658f9"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 113.03 106.68 0)
 		(unit 1)
@@ -8859,7 +9319,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 124.46 133.35 0)
+		(at 139.7 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8870,7 +9330,7 @@
 		(fields_autoplaced yes)
 		(uuid "922b9086-e1b0-472a-bf71-f8a73bc21f6d")
 		(property "Reference" "#PWR035"
-			(at 124.46 137.16 0)
+			(at 139.7 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8881,7 +9341,7 @@
 			)
 		)
 		(property "Value" "VBUS"
-			(at 124.46 128.27 0)
+			(at 139.7 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8891,7 +9351,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 124.46 133.35 0)
+			(at 139.7 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8902,7 +9362,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 124.46 133.35 0)
+			(at 139.7 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8913,7 +9373,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 124.46 133.35 0)
+			(at 139.7 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8937,7 +9397,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 198.12 137.16 0)
+		(at 213.36 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8947,7 +9407,7 @@
 		(dnp no)
 		(uuid "935b147b-9719-43dc-a3f5-97386ca1289b")
 		(property "Reference" "#PWR046"
-			(at 198.12 143.51 0)
+			(at 213.36 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8958,7 +9418,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 198.12 141.224 0)
+			(at 213.36 141.224 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8968,7 +9428,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 198.12 137.16 0)
+			(at 213.36 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8979,7 +9439,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 198.12 137.16 0)
+			(at 213.36 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8990,7 +9450,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 198.12 137.16 0)
+			(at 213.36 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9091,7 +9551,7 @@
 	)
 	(symbol
 		(lib_id "LED:SK6812")
-		(at 101.6 148.59 0)
+		(at 116.84 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9102,7 +9562,7 @@
 		(fields_autoplaced yes)
 		(uuid "99f4cbfd-1f35-4417-8bc9-af4f1a6678f8")
 		(property "Reference" "D5"
-			(at 111.76 142.1698 0)
+			(at 127 142.1698 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9112,7 +9572,7 @@
 			)
 		)
 		(property "Value" "SK6812"
-			(at 111.76 144.7098 0)
+			(at 127 144.7098 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9122,7 +9582,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_SK6812_PLCC4_5.0x5.0mm_P3.2mm"
-			(at 102.87 156.21 0)
+			(at 118.11 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9134,7 +9594,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/1138/SK6812+LED+datasheet+.pdf"
-			(at 104.14 158.115 0)
+			(at 119.38 158.115 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9146,7 +9606,7 @@
 			)
 		)
 		(property "Description" "RGB LED with integrated controller"
-			(at 101.6 148.59 0)
+			(at 116.84 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9256,7 +9716,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 127 137.16 90)
+		(at 142.24 137.16 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9266,7 +9726,7 @@
 		(dnp no)
 		(uuid "a1f1bc09-4052-4141-9fc5-f328d2ed86c4")
 		(property "Reference" "C9"
-			(at 127 130.81 90)
+			(at 142.24 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9276,7 +9736,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 128.778 133.35 90)
+			(at 144.018 133.35 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9285,8 +9745,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 127 137.16 0)
+		(property "Footprint" "EasyEDA:R0603"
+			(at 142.24 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9297,7 +9757,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 127 137.16 0)
+			(at 142.24 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9308,7 +9768,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 137.16 137.16 0)
+			(at 152.4 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9413,7 +9873,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 170.18 133.35 0)
+		(at 185.42 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9424,7 +9884,7 @@
 		(fields_autoplaced yes)
 		(uuid "a7f5f0f4-8669-4cc9-9995-35d48833291f")
 		(property "Reference" "#PWR041"
-			(at 170.18 137.16 0)
+			(at 185.42 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9435,7 +9895,7 @@
 			)
 		)
 		(property "Value" "VBUS"
-			(at 170.18 128.27 0)
+			(at 185.42 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9445,7 +9905,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 170.18 133.35 0)
+			(at 185.42 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9456,7 +9916,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 170.18 133.35 0)
+			(at 185.42 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9467,7 +9927,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 170.18 133.35 0)
+			(at 185.42 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9521,7 +9981,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
 			(at 44.45 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -9616,7 +10076,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 78.74 156.21 0)
+		(at 93.98 156.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9627,7 +10087,7 @@
 		(fields_autoplaced yes)
 		(uuid "a9803cd1-5227-40a9-80b4-968aa5900f89")
 		(property "Reference" "#PWR030"
-			(at 78.74 162.56 0)
+			(at 93.98 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9638,7 +10098,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 78.74 161.29 0)
+			(at 93.98 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9648,7 +10108,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 78.74 156.21 0)
+			(at 93.98 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9659,7 +10119,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 156.21 0)
+			(at 93.98 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9670,7 +10130,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 78.74 156.21 0)
+			(at 93.98 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9694,7 +10154,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 193.04 133.35 0)
+		(at 208.28 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9705,7 +10165,7 @@
 		(fields_autoplaced yes)
 		(uuid "ab3867aa-3d86-4669-aa80-64d59d1e57af")
 		(property "Reference" "#PWR044"
-			(at 193.04 137.16 0)
+			(at 208.28 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9716,7 +10176,7 @@
 			)
 		)
 		(property "Value" "VBUS"
-			(at 193.04 128.27 0)
+			(at 208.28 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9726,7 +10186,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 193.04 133.35 0)
+			(at 208.28 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9737,7 +10197,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 133.35 0)
+			(at 208.28 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9748,7 +10208,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 193.04 133.35 0)
+			(at 208.28 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9772,7 +10232,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 193.04 156.21 0)
+		(at 208.28 156.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9783,7 +10243,7 @@
 		(fields_autoplaced yes)
 		(uuid "ac8e00ab-e15a-447d-a764-eeb30f13ee67")
 		(property "Reference" "#PWR045"
-			(at 193.04 162.56 0)
+			(at 208.28 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9794,7 +10254,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 193.04 161.29 0)
+			(at 208.28 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9804,7 +10264,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 193.04 156.21 0)
+			(at 208.28 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9815,7 +10275,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 156.21 0)
+			(at 208.28 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9826,7 +10286,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 193.04 156.21 0)
+			(at 208.28 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9850,7 +10310,7 @@
 	)
 	(symbol
 		(lib_id "LED:SK6812")
-		(at 78.74 148.59 0)
+		(at 93.98 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9861,7 +10321,7 @@
 		(fields_autoplaced yes)
 		(uuid "b11f449c-afc1-438d-b4f1-c66c2266cf81")
 		(property "Reference" "D4"
-			(at 88.9 142.1698 0)
+			(at 104.14 142.1698 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9871,7 +10331,7 @@
 			)
 		)
 		(property "Value" "SK6812"
-			(at 88.9 144.7098 0)
+			(at 104.14 144.7098 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9881,7 +10341,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_SK6812_PLCC4_5.0x5.0mm_P3.2mm"
-			(at 80.01 156.21 0)
+			(at 95.25 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9893,7 +10353,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/1138/SK6812+LED+datasheet+.pdf"
-			(at 81.28 158.115 0)
+			(at 96.52 158.115 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9905,7 +10365,7 @@
 			)
 		)
 		(property "Description" "RGB LED with integrated controller"
-			(at 78.74 148.59 0)
+			(at 93.98 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9931,6 +10391,83 @@
 			(project "DeskMate"
 				(path "/2888927c-9dcb-4144-b06b-45a6229658f9"
 					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 201.93 25.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b3f1b46e-45b1-48ba-ade0-771b033d3b7a")
+		(property "Reference" "#PWR047"
+			(at 201.93 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 201.422 21.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 201.93 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 201.93 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 201.93 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "89b473a0-39d1-442e-bf30-801f8df3ce07")
+		)
+		(instances
+			(project "DeskMate"
+				(path "/2888927c-9dcb-4144-b06b-45a6229658f9"
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -9970,7 +10507,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Horizontal"
 			(at 44.45 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -10117,8 +10654,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VBUS")
-		(at 78.74 133.35 0)
+		(lib_id "Device:R_Small")
+		(at 201.93 27.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10127,30 +10664,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "cc8d5e25-e7f8-4b36-8470-aa9c211546c9")
-		(property "Reference" "#PWR029"
-			(at 78.74 137.16 0)
-			(hide yes)
+		(uuid "c65d1c23-2f72-40f6-9a9f-215f6f5bd1f5")
+		(property "Reference" "R3"
+			(at 204.47 26.6699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10kR"
+			(at 204.47 29.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "VBUS"
-			(at 78.74 128.27 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 78.74 133.35 0)
+		(property "Footprint" "EasyEDA:R0805"
+			(at 201.93 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10161,7 +10699,88 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 133.35 0)
+			(at 201.93 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 201.93 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "99c46297-8895-40f8-a3e8-0b3e01aaded4")
+		)
+		(pin "2"
+			(uuid "4df3fe7f-8e4e-497a-b321-e7a61cda3aae")
+		)
+		(instances
+			(project "DeskMate"
+				(path "/2888927c-9dcb-4144-b06b-45a6229658f9"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 93.98 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cc8d5e25-e7f8-4b36-8470-aa9c211546c9")
+		(property "Reference" "#PWR029"
+			(at 93.98 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 93.98 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 93.98 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10172,7 +10791,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 78.74 133.35 0)
+			(at 93.98 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10196,7 +10815,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 152.4 137.16 0)
+		(at 167.64 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10206,7 +10825,7 @@
 		(dnp no)
 		(uuid "cd8ac1e9-34f7-4bc8-8c2c-691a0c0e21c8")
 		(property "Reference" "#PWR040"
-			(at 152.4 143.51 0)
+			(at 167.64 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10217,7 +10836,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 152.4 141.224 0)
+			(at 167.64 141.224 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10227,7 +10846,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 152.4 137.16 0)
+			(at 167.64 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10238,7 +10857,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 137.16 0)
+			(at 167.64 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10249,7 +10868,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 152.4 137.16 0)
+			(at 167.64 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10428,7 +11047,7 @@
 	)
 	(symbol
 		(lib_id "LED:SK6812")
-		(at 55.88 148.59 0)
+		(at 71.12 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10439,7 +11058,7 @@
 		(fields_autoplaced yes)
 		(uuid "d8ae9050-e0a8-42ee-aa4e-1b80bfba9d5a")
 		(property "Reference" "D3"
-			(at 66.04 142.1698 0)
+			(at 81.28 142.1698 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10449,7 +11068,7 @@
 			)
 		)
 		(property "Value" "SK6812"
-			(at 66.04 144.7098 0)
+			(at 81.28 144.7098 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10459,7 +11078,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_SK6812_PLCC4_5.0x5.0mm_P3.2mm"
-			(at 57.15 156.21 0)
+			(at 72.39 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10471,7 +11090,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/1138/SK6812+LED+datasheet+.pdf"
-			(at 58.42 158.115 0)
+			(at 73.66 158.115 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10483,7 +11102,7 @@
 			)
 		)
 		(property "Description" "RGB LED with integrated controller"
-			(at 55.88 148.59 0)
+			(at 71.12 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10516,7 +11135,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 38.1 137.16 0)
+		(at 53.34 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10526,7 +11145,7 @@
 		(dnp no)
 		(uuid "ddfeab73-a3f6-4d16-8191-09530df43bad")
 		(property "Reference" "#PWR025"
-			(at 38.1 143.51 0)
+			(at 53.34 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10537,7 +11156,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 38.1 141.224 0)
+			(at 53.34 141.224 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10547,7 +11166,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 38.1 137.16 0)
+			(at 53.34 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10558,7 +11177,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 137.16 0)
+			(at 53.34 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10569,7 +11188,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 38.1 137.16 0)
+			(at 53.34 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10593,7 +11212,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 33.02 156.21 0)
+		(at 48.26 156.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10604,7 +11223,7 @@
 		(fields_autoplaced yes)
 		(uuid "e3dd60c8-5290-4a07-aa15-72dc44a2ecf7")
 		(property "Reference" "#PWR023"
-			(at 33.02 162.56 0)
+			(at 48.26 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10615,7 +11234,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 33.02 161.29 0)
+			(at 48.26 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10625,7 +11244,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 33.02 156.21 0)
+			(at 48.26 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10636,7 +11255,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.02 156.21 0)
+			(at 48.26 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10647,7 +11266,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 33.02 156.21 0)
+			(at 48.26 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10671,7 +11290,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 147.32 156.21 0)
+		(at 162.56 156.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10682,7 +11301,7 @@
 		(fields_autoplaced yes)
 		(uuid "e9504913-281d-4a4c-a5b7-62f698aba1b0")
 		(property "Reference" "#PWR039"
-			(at 147.32 162.56 0)
+			(at 162.56 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10693,7 +11312,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 147.32 161.29 0)
+			(at 162.56 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10703,7 +11322,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 147.32 156.21 0)
+			(at 162.56 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10714,7 +11333,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 147.32 156.21 0)
+			(at 162.56 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10725,7 +11344,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 147.32 156.21 0)
+			(at 162.56 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10749,7 +11368,7 @@
 	)
 	(symbol
 		(lib_id "LED:SK6812")
-		(at 147.32 148.59 0)
+		(at 162.56 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10760,7 +11379,7 @@
 		(fields_autoplaced yes)
 		(uuid "e977f0c1-cc1f-43e2-834d-6c454b63f7f8")
 		(property "Reference" "D7"
-			(at 157.48 142.1698 0)
+			(at 172.72 142.1698 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10770,7 +11389,7 @@
 			)
 		)
 		(property "Value" "SK6812"
-			(at 157.48 144.7098 0)
+			(at 172.72 144.7098 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10780,7 +11399,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_SK6812_PLCC4_5.0x5.0mm_P3.2mm"
-			(at 148.59 156.21 0)
+			(at 163.83 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10792,7 +11411,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/1138/SK6812+LED+datasheet+.pdf"
-			(at 149.86 158.115 0)
+			(at 165.1 158.115 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10804,7 +11423,7 @@
 			)
 		)
 		(property "Description" "RGB LED with integrated controller"
-			(at 147.32 148.59 0)
+			(at 162.56 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11071,7 +11690,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 58.42 137.16 90)
+		(at 73.66 137.16 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11081,7 +11700,7 @@
 		(dnp no)
 		(uuid "fbf3f009-86e2-4aba-9666-0ec0041fbf1f")
 		(property "Reference" "C6"
-			(at 58.42 130.81 90)
+			(at 73.66 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11091,7 +11710,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 60.198 133.35 90)
+			(at 75.438 133.35 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11100,8 +11719,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 58.42 137.16 0)
+		(property "Footprint" "EasyEDA:R0603"
+			(at 73.66 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11112,7 +11731,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 137.16 0)
+			(at 73.66 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11123,7 +11742,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 68.58 137.16 0)
+			(at 83.82 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11150,7 +11769,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 55.88 133.35 0)
+		(at 71.12 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11161,7 +11780,7 @@
 		(fields_autoplaced yes)
 		(uuid "fc8bd2e7-8d14-49ef-8be7-a1a65ebc40e2")
 		(property "Reference" "#PWR026"
-			(at 55.88 137.16 0)
+			(at 71.12 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11172,7 +11791,7 @@
 			)
 		)
 		(property "Value" "VBUS"
-			(at 55.88 128.27 0)
+			(at 71.12 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11182,7 +11801,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 55.88 133.35 0)
+			(at 71.12 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11193,7 +11812,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 55.88 133.35 0)
+			(at 71.12 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11204,7 +11823,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 55.88 133.35 0)
+			(at 71.12 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11228,7 +11847,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 33.02 133.35 0)
+		(at 48.26 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11239,7 +11858,7 @@
 		(fields_autoplaced yes)
 		(uuid "fd44ef68-9e26-457b-bfe8-b6da25488856")
 		(property "Reference" "#PWR024"
-			(at 33.02 137.16 0)
+			(at 48.26 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11250,7 +11869,7 @@
 			)
 		)
 		(property "Value" "VBUS"
-			(at 33.02 128.27 0)
+			(at 48.26 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11260,7 +11879,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 33.02 133.35 0)
+			(at 48.26 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11271,7 +11890,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.02 133.35 0)
+			(at 48.26 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11282,7 +11901,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 33.02 133.35 0)
+			(at 48.26 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
