@@ -3766,12 +3766,96 @@
 		(uuid "0b179345-6fe2-4d25-98a5-d6d1b537ff05")
 	)
 	(no_connect
+		(at 241.3 60.96)
+		(uuid "0b7c33d4-cf54-4fbf-b7c2-aafd0341fa07")
+	)
+	(no_connect
 		(at 215.9 148.59)
 		(uuid "1f23faf7-fed2-43a3-bb93-0fd2c29a8d4a")
 	)
 	(no_connect
+		(at 241.3 38.1)
+		(uuid "27a9e13f-4874-4d68-ad0e-cebb0ccdd1cd")
+	)
+	(no_connect
+		(at 241.3 73.66)
+		(uuid "2f863cb8-a43d-4d59-9468-73c689bdbbc1")
+	)
+	(no_connect
+		(at 210.82 76.2)
+		(uuid "46cccc46-896a-499b-a9fa-caf66b7406a8")
+	)
+	(no_connect
+		(at 241.3 30.48)
+		(uuid "4dca749b-449f-4489-8202-35a69906b2b3")
+	)
+	(no_connect
+		(at 241.3 63.5)
+		(uuid "63836ca5-cc1b-4d1a-b518-520025d93fc8")
+	)
+	(no_connect
+		(at 241.3 33.02)
+		(uuid "6b40b0e6-710d-4dfc-83c8-c052db1d19b9")
+	)
+	(no_connect
+		(at 241.3 66.04)
+		(uuid "6c129123-301c-4f90-9288-257302bfe3bc")
+	)
+	(no_connect
+		(at 241.3 50.8)
+		(uuid "70b5f0fd-57eb-43a5-8659-58801340115f")
+	)
+	(no_connect
+		(at 241.3 55.88)
+		(uuid "7a64213d-c741-48fa-8704-5d311d4a098a")
+	)
+	(no_connect
 		(at 55.88 58.42)
 		(uuid "89b0737a-91c6-4d94-b1a2-21e801ce360b")
+	)
+	(no_connect
+		(at 241.3 71.12)
+		(uuid "9225cd45-4bb2-4f68-a2ec-e66abdeee31c")
+	)
+	(no_connect
+		(at 241.3 45.72)
+		(uuid "9a3aebae-157d-46af-902a-13f96d30e410")
+	)
+	(no_connect
+		(at 241.3 48.26)
+		(uuid "9b0096aa-5840-48be-9164-72ffb505b7d6")
+	)
+	(no_connect
+		(at 210.82 43.18)
+		(uuid "a5d46b77-a05f-4703-a454-9e4f16dc745f")
+	)
+	(no_connect
+		(at 241.3 35.56)
+		(uuid "c875f18a-4076-49c0-9bff-fa75e9bc5adb")
+	)
+	(no_connect
+		(at 210.82 38.1)
+		(uuid "d753e726-8f8c-46dd-8fea-71d7d288e0ce")
+	)
+	(no_connect
+		(at 241.3 58.42)
+		(uuid "e5532498-ec57-4ddd-8e3d-746b5a61f36d")
+	)
+	(no_connect
+		(at 241.3 76.2)
+		(uuid "e89e0cf5-b3f1-4968-9d97-444615e1b66a")
+	)
+	(no_connect
+		(at 241.3 53.34)
+		(uuid "ef57559c-5061-471c-a16d-9f9a2623cb36")
+	)
+	(no_connect
+		(at 210.82 40.64)
+		(uuid "f091cce8-5f27-4cf7-ab98-32d871e416ea")
+	)
+	(no_connect
+		(at 241.3 68.58)
+		(uuid "f9a7d260-9775-4ffd-807f-0d4d55e8155f")
 	)
 	(wire
 		(pts
