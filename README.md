@@ -16,7 +16,7 @@ The display syncs with Home Assistant and shows weather, date and time and any s
 
 ![Schematic](Assets/Schematic.png)
 
-The scematic is pretty simple:
+The schematic is pretty simple:
 
 - a ESP32-S3 module with 4 keyboard switches
 - a USB-C port with proper esd protection
@@ -27,7 +27,7 @@ The scematic is pretty simple:
 
 ![PCB in CAD](Assets/PCB_CAD.png)
 
-The pcb is under 100x100mm so it doesn't ost extra when ordering with JLCPCB PCBA assembly.
+The pcb is under 100x100mm so it doesn't cost extra when ordering with JLCPCB PCBA assembly.
 
 It is a 2 layer board. The signal traces are split between the front layer and the back layer, isolated from eachother with a ground plane on both layers.
 
